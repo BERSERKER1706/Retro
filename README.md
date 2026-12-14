@@ -194,17 +194,16 @@ cd Retro
 
 | # | Look | Mood | # | Look | Mood |
 |:-:|---|---|:-:|---|---|
-| 1 | **Original** | The untouched photo | 12 | **Bright** | Airy and lifted |
-| 2 | **Sepia** | Old family album | 13 | **Moody** | Dark and desaturated |
-| 3 | **Vignette** | Dark, focused edges | 14 | **Negative** | Colours inverted |
-| 4 | **Grain** | Gritty film stock | 15 | **Poster** | Flat, reduced colours |
-| 5 | **Faded** | Sun-bleached memory | 16 | **Blur** | Soft focus |
-| 6 | **Noir** | High-contrast black and white | 17 | **Cyanotype** | Blueprint-blue print |
-| 7 | **Duotone** | Two-colour poster look | 18 | **Sunset** | Orange-pink wash |
-| 8 | **Vintage** | Warm, aged print | 19 | **Emboss** | Raised, carved relief |
-| 9 | **Warm** | Golden-hour glow | 20 | **Sketch** | Pencil-drawn edges |
-| 10 | **Cool** | Cold, blue-leaning tones | 21 | **Pixelate** | Chunky retro pixels |
-| 11 | **Dramatic** | Punchy contrast | | | |
+| 1 | **Dramatic** | Punchy contrast | 11 | **Bright** | Airy and lifted |
+| 2 | **Sepia** | Old family album | 12 | **Moody** | Dark and desaturated |
+| 3 | **Vignette** | Dark, focused edges | 13 | **Negative** | Colours inverted |
+| 4 | **Grain** | Gritty film stock | 14 | **Poster** | Flat, reduced colours |
+| 5 | **Faded** | Sun-bleached memory | 15 | **Blur** | Soft focus |
+| 6 | **Noir** | High-contrast black and white | 16 | **Cyanotype** | Blueprint-blue print |
+| 7 | **Duotone** | Two-colour poster look | 17 | **Sunset** | Orange-pink wash |
+| 8 | **Vintage** | Warm, aged print | 18 | **Emboss** | Raised, carved relief |
+| 9 | **Warm** | Golden-hour glow | 19 | **Sketch** | Pencil-drawn edges |
+| 10 | **Cool** | Cold, blue-leaning tones | 20 | **Pixelate** | Chunky retro pixels |
 
 
 The number in each archive tile matches this table, and `Original` is tile 01.
@@ -458,7 +457,7 @@ Ideas, bug reports and new looks are welcome.
 
 ## Author
 
-Built by **Sir Skull** ([@BERSERKER1706](https://github.com/BERSERKER1706)), B.Tech Computer Science student at B.K. Birla Institute of Engineering and Technology, Pilani.
+Built by **Sir P.** ([@BERSERKER1706](https://github.com/BERSERKER1706)), B.Tech Computer Science student at B.K. Birla Institute of Engineering and Technology, Pilani.
 
 If Retro Lens made your photo look better, share it with your circle, and a ⭐ on the repo is much appreciated.
 
